@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> MY TREE! </title>
+        <link rel="stylesheet" href="main.css">
+    </head>
+    <body>  
+        <h1> DECORE MY TREE &lt;3 </h1>
+        
+        <i> Dont be shy! You can write anything! </i>
+        <br></br>
+        <p id=hint hidden>Click to add your message. </p> 
+        <div id="tree">
+            <img src="tree.png" alt="Christmas tree">
+        </div>
+        <br></br>
+        <button id="hangButton">Leave a message!</button>
+        <button id="cancelButton" class="outline" hidden>cancel :[</button>
+        <p id="count">0 messages!</p>
+        <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+        <script src="script.js"></script>
+    </body>
+    <dialog id="writeBox" >
+        <form id="form">
+            <h2>Write your message here!</h2>
+
+            <p>Pick an image for your gift </p>
+            <div id="picker">
+                <label><input type="radio" name="gift" value="gift1.png" checked><img src="gift1.png" alt="Gift 1"></label>
+                <label><input type="radio" name="gift" value="gift2.png"><img src="gift2.png" alt="Gift 2"></label>
+                <label><input type="radio" name="gift" value="gift3.png"><img src="gift3.png" alt="Gift 3"></label>
+            </div>
+            <label for="nameInput">your name</label>
+            <input id="nameInput" type="text" maxlength="30" required>
+ 
+            <label for="messageInput">your message</label>
+            <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
+
+            <button type="submit">Hang it on the tree!:) </button>
+            <button type="button" id="cancelButton" class="outline">cancel :[ </button>
+        </form>
+    </dialog>
+        <dialog id="readBox">
+        <img id="readGift" alt="" width="80">
+        <p id="readMessage"></p>
+        <p id="readName" class="note"></p>
+        <button id="closeButton" class="outline">close</button>
+    </dialog>
+
+</html>
